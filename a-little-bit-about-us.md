@@ -9,7 +9,7 @@ here in **NetHood** we are addressing a wide audience of amateurs athletes from 
 NetHood is a platform that help it's users to organise an event in the sport types they are interested in.
 every user can choose to be subscribed in many sport types that he would like and to allow other users to rank him in the specific type of sport.
 
-a user will be regarded as "ranked user" just if more than 10 other users will rank him, and just after that,   other users will be able to view his rank.
+a user will be regarded as "ranked user" just if more than 10 other users ranked him, and just after that, other users will be able to view his rank.
 
 one of the main goals is that every user will be able to know where and when a sport event that he is interested in will take place, and what is the average rank of the participants. 
 
