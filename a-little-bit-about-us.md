@@ -15,7 +15,7 @@ one of the main goals is that every user will be able to know where and when a s
 
 there is no option to add "friends" in NetHood. this is an open platform that share it's information with everyone. there is however an option to save contacts.
 
-NetHood will help it's users to find what they are looking for in the world of amateur sport, by using a strong and detailed database and afficient filtering and features.
+NetHood will help it's users to find what they are looking for in the world of amateur sport, by using a strong and detailed database and afficient filtering and search features.
 
 sport instructors, sport venues, gyms and etc will be able to offer their services and advertise themselves across the NetHood platform.        
 
