@@ -20,6 +20,7 @@ on the left hand side there will be a search bar with a quick result view.(simil
 When others will view the users personal page they will see his stats.
 all of his subscribed sports will be shown in different tabs under his name and profile picture, there will be displayed his ranks, number of events he participated in, his groups and stats if available.
 there will be an option to add every user to the contact list, send him an invitation, send him a message and browse through his pictures, that he uploaded or tagged in.
+most importantly, other users will be able to give ranks to the user. this will be possible only if they both participated in the same event.
 
 ### Editing your personal data:
 every user will be able to edit his personal data. he will be able to change the city he lives in, availability time range, upload pictures and more.
