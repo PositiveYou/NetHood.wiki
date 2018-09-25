@@ -5,4 +5,4 @@ Before you ask us out, [[get to know us|Get to know us]] a bit. Find out about o
 
 ## Definitions:
 [[Main-Page|Main-Page]] - The Main application look and features.
-
+[[Look for events|Look for events]] - Our main feature to connect people.
