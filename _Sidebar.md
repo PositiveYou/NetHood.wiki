@@ -1,1 +1,1 @@
-[Index|Home Page]
+[Index|Home]
