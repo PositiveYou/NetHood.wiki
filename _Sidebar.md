@@ -1,2 +1,5 @@
 [[Index|Home]]
-[[Definitions|Definistion]]
+
+***
+
+[[Definitions|Definistions]]
