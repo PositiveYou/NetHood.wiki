@@ -4,7 +4,7 @@ Here in **NetHood** we are addressing a wide audience of amateurs athletes from 
  **The Pain:** Absents of tools and ability to find groups or people who share the same interests by location, sport-type and the rank of the athletes.
 
 ##  What is NetHood?
-NetHood is a platform that helps it's users to arrange events of the sport-types they are interested in. Every user can choose to be subscribed in as many sport-types as he like and to allow other users to rank him in the specific type of sport.
+NetHood is a platform that helps it's users to arrange events of the sport-types they are interested in. Every user can choose to be subscribed to many sport-types as he like and to allow other users to rank him in the specific type of sport.
 
 Every user will be regarded as "ranked user" just if more than 10 other users ranked him, and just after that, other users will be able to view his rank.
 
